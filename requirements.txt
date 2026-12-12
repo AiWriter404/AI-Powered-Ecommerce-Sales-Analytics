@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+openpyxl
+google-genai
+fpdf2
+jupyter
