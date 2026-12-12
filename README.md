@@ -123,14 +123,16 @@ The Online Retail II dataset contains historical transactional data from a UK-ba
 ```text
 AI-Powered-Ecommerce-Sales-Analytics/
 │
-├── notebooks/
-│   └── ecommerce_sales_analytics.ipynb
+├── AI-Powered-Ecommerce-Sales-Analytics.ipynb
 │
 ├── data/
 │   └── README.md
 │
 ├── reports/
-│   └── README.md
+│   ├── README.md
+│   ├── sales_analysis_summary.xlsx
+│   ├── sales_analysis_report.pdf
+│   └── ai_insights.txt
 │
 ├── visualizations/
 │   └── README.md
@@ -151,13 +153,45 @@ AI-Powered-Ecommerce-Sales-Analytics/
 - [x] Dataset selected.
 - [x] Dataset loaded into Kaggle Notebook.
 - [x] Initial dataset inspection completed.
-- [ ] Exploratory Data Analysis.
-- [ ] Data cleaning and preprocessing.
-- [ ] Sales and revenue analysis.
-- [ ] Interactive visualizations.
-- [ ] AI-powered business insights.
-- [ ] Downloadable analytical reports.
+- [x] Data cleaning and preprocessing.
+- [x] Exploratory Data Analysis.
+- [x] Sales and revenue analysis.
+- [x] Interactive visualizations.
+- [x] AI-powered business insights (Google Gemini).
+- [x] Downloadable analytical reports (Excel, PDF, text).
 - [ ] Final project documentation.
+
+## 🔎 Key Findings
+
+Results after cleaning (1,003,432 transaction rows, December 2009 to 9 December 2011):
+
+| Metric | Value |
+|---|---|
+| Total revenue | 19,399,965 |
+| Total orders | 39,514 |
+| Average order value | 490.96 |
+| Best month | November 2011 (1,452,116) |
+| Weakest full month | February 2011 (507,867) |
+| Top product | REGENCY CAKESTAND 3 TIER |
+| United Kingdom share of revenue | 85.3% |
+| Top export country | EIRE |
+| Top 10 customers' share of known-customer revenue | 16.1% |
+
+- Sales are seasonal: September to November brought about 36% of revenue in 2010.
+- Most sales happen on weekdays between 10:00 and 15:00. Saturday has almost no records.
+- About 22.6% of rows have no Customer ID, so customer analysis uses only the remaining rows.
+- The dataset has no cost data, so these figures are revenue, not profit.
+
+### Data cleaning decisions
+
+- Removed 34,335 exact duplicate rows.
+- Separated 19,104 cancelled invoices (Invoice starting with `C`) into their own table.
+- Removed rows with zero or negative Quantity or Price, and non-product stock codes (POST, BANK CHARGES, AMAZONFEE and similar).
+- Removed two very large orders (invoices 541431 and 581483) because they were fully cancelled later.
+
+### Using the Gemini step
+
+The AI insights section uses the `google-genai` package. Store your API key as a Kaggle Secret named `GEMINI_API_KEY`. Never write the key in the notebook or commit it to GitHub. The free tier has a small daily request limit, so the notebook sends one request only.
 
 ## 💡 Expected Outcomes
 
