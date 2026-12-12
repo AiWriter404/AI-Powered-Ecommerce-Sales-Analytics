@@ -1,0 +1,24 @@
+Here is the sales analysis report:
+
+### 1. Performance Summary
+Over the two-year period, the business generated £19.4 million across 39,514 orders with a strong average order value of £490.96. Sales were heavily concentrated in the UK (85.3%) and peaked sharply between September and November, which accounted for over a third of annual revenue. Purchasing occurred almost entirely during weekday working hours (10:00 to 15:00), pointing to a strong commercial or wholesale customer base.
+
+---
+
+### 2. Growth Opportunities
+1. **International Expansion:** With the UK driving over 85% of sales, expanding marketing into neighboring markets like Ireland (the top export destination) and mainland Europe offers significant untapped revenue.
+2. **Product Bundling:** Leverage the popularity of the best-selling "Regency Cakestand" by creating complementary tea-party or home-decor bundles to raise order values further.
+3. **Off-Peak and Weekend Campaigns:** Launch targeted digital promotions and flash sales on evenings and weekends to reach retail consumers outside of regular business hours.
+
+---
+
+### 3. Risks
+1. **Seasonal Cash-Flow Vulnerability:** Earning 36% of sales in just three months leaves the business exposed to severe cash-flow dips during slow periods, especially in February.
+2. **Customer and Market Concentration:** Depending on the UK for 85.3% of revenue and relying on just 10 customers for 16.1% of sales leaves the company vulnerable to local economic downturns or the loss of a key buyer.
+
+---
+
+### 4. Practical Recommendations
+1. **Launch a February "Spring Kick-Off" Promotion:** Create targeted discounts or clearance events in late January and February to generate cash flow and smooth out the annual revenue slump.
+2. **Build a Key-Account Retention Program:** Assign a dedicated account manager to the top 10 buyers, offering custom pricing and loyalty terms to protect this crucial 16.1% share of revenue.
+3. **Align Operations to Peak Hours:** Schedule staff, warehouse packing, and customer service resources around peak demand (weekdays between 10:00 and 15:00) to ensure fast shipping and high customer satisfaction.
